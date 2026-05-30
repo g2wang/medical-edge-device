@@ -1,0 +1,8 @@
+[package]
+name = "medical-edge-device"
+version = "0.1.0"
+edition = "2021"
+description = "Embedded Linux Rust demo for a medical edge patient monitor"
+license = "MIT"
+
+[dependencies]
